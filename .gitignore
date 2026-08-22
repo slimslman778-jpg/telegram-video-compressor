@@ -1,0 +1,6 @@
+.env
+*.session
+downloads/
+outputs/
+__pycache__/
+*.pyc
