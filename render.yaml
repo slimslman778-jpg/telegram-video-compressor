@@ -1,0 +1,17 @@
+services:
+  - type: worker
+    name: telegram-video-compressor
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: MAX_CONCURRENT_JOBS
+        value: "1"
+      - key: MAX_FILE_SIZE_MB
+        value: "1000"
